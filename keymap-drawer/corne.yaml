@@ -13,7 +13,7 @@ layers:
   - O
   - P
   - '-'
-  - {t: Esc, h: '&meh'}
+  - {t: Esc, h: F13}
   - {t: A, h: Ctrl}
   - {t: S, h: Alt}
   - {t: D, h: Cmd}
@@ -38,7 +38,7 @@ layers:
   - /
   - \
   - '&hyper'
-  - '&meh'
+  - F13
   - {t: Space, h: Lower}
   - {t: Enter, h: Raise}
   - Bksp
@@ -252,7 +252,7 @@ combos:
   a: top
   o: 1.0
 - p: [24, 4]
-  k: Screenshot
+  k: Cmd+Shift+4
   l: [Base]
   a: top
   o: 2.0
